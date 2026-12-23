@@ -66,7 +66,7 @@ Population|Vulnerable to Heat Stress;million;;;;;;;;;
 Production|Chemicals|Plastics [per capita];kg/cap/yr;;Per-capita production of plastics;;;;;;;
 Production|Iron and Steel [per capita];kg/cap/yr;;Per-capita production of iron and steel;;;;;;;
 Production|Non-Metallic Minerals|Cement [per capita];kg/cap/yr;;Per-capita production of cement;;;;;;;
-Terrestrial Biodiversity|Land Meeting Local Functional Integrity Threshold [Share];%;;;;Planetary Boundary|Biosphere|Share of land area that satisfies landscape target;unitless;100;;Mx;
+Terrestrial Biodiversity|Land Meeting Local Functional Integrity Threshold [Share];%;;;;Planetary Boundary|Biosphere|Share of human-managed land that satisfies landscape target;unitless;100;;Mx;
 Terrestrial Biodiversity|Land Meeting Local Functional Integrity Threshold|Cropland [Share];%;;;;Planetary Boundary|Biosphere|Share of cropland area that satisfies landscape target;unitless;100;;Mx;
 Terrestrial Biodiversity|Natural Ecosystem Area [Share];%;;;;Planetary Boundary|Biosphere|Share of intact land relative to total land area;unitless;100;;Mx;
 Useful Energy|Industry [per capita];GJ/cap/yr;;;;UE|per capita|Industry;GJ/cap/yr;;;Rx;
